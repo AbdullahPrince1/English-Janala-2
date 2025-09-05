@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Tailwind CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome CDN for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="bg-white shadow px-6 py-4 flex items-center justify-between">
+      <!-- Left: Logo and Text -->
+      <div class="flex items-center space-x-2">
+        <!-- Logo (example: simple SVG) -->
+        <svg
+          class="w-8 h-8 text-blue-600"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+            stroke="currentColor"
+            stroke-width="2"
+            fill="none"
+          />
+          <path
+            d="M8 12l2 2 4-4"
+            stroke="currentColor"
+            stroke-width="2"
+            fill="none"
+          />
+        </svg>
+        <span class="font-bold text-xl text-gray-800">English Janala</span>
+      </div>
+      <!-- Right: Nav Buttons -->
+      <div class="flex items-center space-x-4">
+        <button
+          class="flex items-center text-gray-700 hover:text-blue-600 font-medium"
+        >
+          <i data-feather="help-circle" class="w-5 h-5 mr-1"></i>
+          FAQ
+        </button>
+        <button
+          class="flex items-center text-gray-700 hover:text-blue-600 font-medium"
+        >
+          <i data-feather="book-open" class="w-5 h-5 mr-1"></i>
+          Learn
+        </button>
+        <button
+          class="flex items-center text-gray-700 hover:text-red-600 font-medium"
+        >
+          <i data-feather="log-out" class="w-5 h-5 mr-1"></i>
+          Logout
+        </button>
+      </div>
+    </nav>
+    <main class="w-11/12 mx-auto">
+      <!-- Main content goes here -->
+      <div class="flex flex-col items-center justify-center my-10 space-y-10">
+        <h1 class="font-bold text-5xl">Let's Learn Vocabularies</h1>
+        <div
+          class="flex flex-wrap gap-6 justify-center items-center w-full"
+          id="lesson-container"
+        ></div>
+      </div>
+      <section class="grid grid-cols-3 gap-8 mb-10" id="level-card">
+        <div
+          class="text-center col-span-full p-12 space-y-5 bg-blue-50 rounded-lg"
+        >
+          <h4 class="text-gray-400 font-bold">
+            আপনি এখনো কোন Lesson Select করেন নাই
+          </h4>
+          <h1 class="font-bold text-4xl">একটি Lesson Select করুন।</h1>
+        </div>
+      </section>
+    </main>
+    <!-- modal -->
+    <!-- Open the modal using ID.showModal() method -->
+    <!-- <button class="btn" onclick="my_modal_1.showModal()">open modal</button> -->
+    <dialog id="my_modal" class="modal">
+      <div id="modal-box" class="bg-white rounded-lg text-black p-2"></div>
+    </dialog>
+    <script src="./app.js"></script>
+  </body>
+</html>
